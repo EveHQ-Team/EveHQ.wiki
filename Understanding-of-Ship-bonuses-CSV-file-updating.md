@@ -81,7 +81,11 @@ Affected entity type value could be one of:
 
 Again you need to understand mechanics of the game and the difference between these entity types. Probably in ShipBonuses.csv file you can find most of the bonuses and it's data.
 
-How to find affected entity ID depends on it's type. By the way a bonus can touch a few entities. That means you need to find a few IDs. For ships we need only Item, Group, Category and Market Group entity types.
+How to find affected entity ID depends on it's type. By the way a bonus can touch a few entities. That means you need to find a few IDs. For ships we need only All, Item, Group, Category and Market Group entity types.
+
+#### All
+It's a pretty simple entity type. It relates to such bonuses like: Cargo Capacity, Max Velocity, Warp Speed, etc. In this case the Affected entity ID equals to Ship ID.
+
 #### Item
 For bonuses like Information Command Burst Duration we need to find the ID in ```invItems``` table because Information Command Burst is a module. There are two of them Information Command Burst I and Information Command Burst II. We need to find both.
 ```sql
