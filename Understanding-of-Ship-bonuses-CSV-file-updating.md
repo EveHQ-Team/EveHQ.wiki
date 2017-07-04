@@ -25,7 +25,7 @@ All queries executed against SQLite eve.db database you have downloaded from htt
 
 ## Field values accuring
 ### Ship ID
-The common part for all bonuses is the ship type itself. We can find this pies of information in the invType table with such a query:
+The common part for all bonuses is the ship type itself. We can find this pies of information in the ```invType``` table with such a query:
 ```sql
 SELECT typeID, typeName FROM invTypes WHERE typeName="Probe"
 ```
@@ -79,11 +79,11 @@ Affected entity type value could be one of:
 
 Again you need to understand mechanics of the game and the difference between these entity types. Probably in ShipBonuses.csv file you can find most of the bonuses and it's data.
 
-How to find affected entity ID depends on it's type. By the way a bonus can touch a few entities. That means you need to find a few IDs.
+How to find affected entity ID depends on it's type. By the way a bonus can touch a few entities. That means you need to find a few IDs. For ships we need only Item, Group, Category and Market Group entity types.
 #### Item
 For bonuses like Information Command Burst Duration we need to find the ID in ```invItems``` table because Information Command Burst is a module. There are two of them Information Command Burst I and Information Command Burst II. We need to find both.
 ```sql
-SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command Burst%"
+SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command Burst%" AND published=1
 ```
 <table>
 <tr><td><b>42527</b></td><td><b>Information Command Burst I</b></td></tr>
@@ -94,11 +94,9 @@ SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command 
 
 #### Group
 If in the bonus description we see something like "Rocket Launcher and Light Missile Launcher rate of fire" that means we should search for a Group (not a market group). Probably two groups: Rocket Launchers and Light Missile Launchers.
-For the Rocket Launchers group untilize such a query:
+For the Rocket Launchers group utilize such a query:
 ```sql
-SELECT groupID, categoryID, groupName
-FROM invGroups
-WHERE groupName LIKE "%rocket%" AND published=1
+SELECT groupID, categoryID, groupName FROM invGroups WHERE groupName LIKE "%rocket%" AND published=1
 ```
 <table>
 <tr><td>387</td><td>Rocket</td></tr>
