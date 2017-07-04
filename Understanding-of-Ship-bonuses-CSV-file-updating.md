@@ -27,7 +27,9 @@ All queries executed against SQLite eve.db database you have downloaded from htt
 ### Ship ID
 The common part for all bonuses is the ship type itself. We can find this pies of information in the ```invType``` table with such a query:
 ```sql
-SELECT typeID, typeName FROM invTypes WHERE typeName="Probe"
+SELECT typeID, typeName 
+FROM invTypes 
+WHERE typeName="Probe"
 ```
 In our case the result is ```ShipID 586```.
 
@@ -83,7 +85,9 @@ How to find affected entity ID depends on it's type. By the way a bonus can touc
 #### Item
 For bonuses like Information Command Burst Duration we need to find the ID in ```invItems``` table because Information Command Burst is a module. There are two of them Information Command Burst I and Information Command Burst II. We need to find both.
 ```sql
-SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command Burst%" AND published=1
+SELECT typeID, typeName 
+FROM invTypes 
+WHERE typeName LIKE "%Information Command Burst%" AND published=1
 ```
 <table>
 <tr><td><b>42527</b></td><td><b>Information Command Burst I</b></td></tr>
@@ -96,7 +100,9 @@ SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command 
 If in the bonus description we see something like "Rocket Launcher and Light Missile Launcher rate of fire" that means we should search for a Group (not a market group). Probably two groups: Rocket Launchers and Light Missile Launchers.
 For the Rocket Launchers group utilize such a query:
 ```sql
-SELECT groupID, categoryID, groupName FROM invGroups WHERE groupName LIKE "%rocket%" AND published=1
+SELECT groupID, categoryID, groupName 
+FROM invGroups 
+WHERE groupName LIKE "%rocket%" AND published=1
 ```
 <table>
 <tr><td>387</td><td>Rocket</td></tr>
@@ -106,9 +112,11 @@ SELECT groupID, categoryID, groupName FROM invGroups WHERE groupName LIKE "%rock
 
 
 #### Category
-For instance we have Drone Shield HP bonus. Drones and Fighters are very unique in this means. It is a Category not a Group or Market Group.
+For instance we have Drone Shield HP bonus. Drones and Fighters are very unique in this regard. It is a Category not a Group or Market Group.
 ```sql
-SELECT categoryID, categoryName FROM invCategories WHERE categoryName LIKE "%drone%" AND published=1
+SELECT categoryID, categoryName 
+FROM invCategories 
+WHERE categoryName LIKE "%drone%" AND published=1
 ```
 <table>
 <tr><td><b>18</b></td><td><b>Drone</b></td></tr>
@@ -117,7 +125,9 @@ SELECT categoryID, categoryName FROM invCategories WHERE categoryName LIKE "%dro
 #### Market Group
 For instance if we need to find the Small Hybrid Turret Tracking bonus entity ID. There are two types of Hybrid Turrets: Blasters and Railguns. It is a Market Groups. You can use this query to invMarketGroups table:
 ```sql
-SELECT marketGroupID, parentGroupID, marketGroupName, description FROM invMarketGroups WHERE description LIKE "%blaster%"
+SELECT marketGroupID, parentGroupID, marketGroupName, description 
+FROM invMarketGroups 
+WHERE description LIKE "%blaster%"
 ```
 <table>
 <tr><td>86</td><td>10</td><td>Hybrid Turrets</td><td>Hybrid turrets are specifically designed to house railguns and blasters.</td></tr>
@@ -143,7 +153,9 @@ For a role bonus this value is ```0```.
 
 For a skill level depended bonus we need to find it the very same way as we have found ship ID. For our Probe's Core and Combat Scanner Probe strength bonus we can find it by the name of the skill from ship's bonuses description:
 ```sql
-SELECT typeID, typeName FROM invTypes WHERE typeName="Minmatar Frigate"
+SELECT typeID, typeName 
+FROM invTypes 
+WHERE typeName="Minmatar Frigate"
 ```
 <table><tr>
 <td>3329</td><td>Minmatar Frigate</td></tr></table>
