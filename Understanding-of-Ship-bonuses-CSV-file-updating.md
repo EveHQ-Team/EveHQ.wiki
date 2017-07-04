@@ -21,7 +21,9 @@ For each bonus we need to collect this data:
 10. Value of the bonus.
 11. A short, meaningful description that will be displayed as effect name in the audit window. 
 
-## Field values accruing
+All queries executed against SQLite eve.db database you have downloaded from https://www.fuzzwork.co.uk/dump/latest. You can use an Open Source tool [SQLiteStudio](https://sqlitestudio.pl/index.rvt) from SalSoft.
+
+## Field values accuring
 ### Ship ID
 The common part for all bonuses is the ship type itself. We can find this pies of information in the invType table with such a query:
 ```sql
@@ -64,6 +66,7 @@ INNER JOIN dgmAttributeTypes ON dgmAttributeTypes.attributeID=dgmTypeAttributes.
 WHERE dgmTypeAttributes.attributeID=1371
 ```
 
+### Affected entity ID and type
 Affected entity type value could be one of:
 * 0 - All,
 * 1 - Item (ex. Shield Command Burst, Armor EM, Kinetic Missile),
@@ -74,7 +77,63 @@ Affected entity type value could be one of:
 * 6 - Slot,
 * 7 - Attribute.
 
-Again you need to understand mechanics of the game and the difference between these entity types.
+Again you need to understand mechanics of the game and the difference between these entity types. Probably in ShipBonuses.csv file you can find most of the bonuses and it's data.
+
+How to find affected entity ID depends on it's type. By the way a bonus can touch a few entities. That means you need to find a few IDs.
+#### Item
+For bonuses like Information Command Burst Duration we need to find the ID in ```invItems``` table because Information Command Burst is a module. There are two of them Information Command Burst I and Information Command Burst II. We need to find both.
+```sql
+SELECT typeID, typeName FROM invTypes WHERE typeName LIKE "%Information Command Burst%"
+```
+<table>
+<tr><td><b>42527</b></td><td><b>Information Command Burst I</b></td></tr>
+<tr><td>43548</td><td>Information Command Burst I Blueprint</td></tr>
+<tr><td><b>43554</b></td><td><b>Information Command Burst II</b></td></tr>
+<tr><td>43608</td><td>Information Command Burst II Blueprint</td></tr>
+</table>
+
+#### Group
+If in the bonus description we see something like "Rocket Launcher and Light Missile Launcher rate of fire" that means we should search for a Group (not a market group). Probably two groups: Rocket Launchers and Light Missile Launchers.
+For the Rocket Launchers group untilize such a query:
+```sql
+SELECT groupID, categoryID, groupName
+FROM invGroups
+WHERE groupName LIKE "%rocket%" AND published=1
+```
+<table>
+<tr><td>387</td><td>Rocket</td></tr>
+<tr><td><b>507</b></td><td><b>Missile Launcher Rocket</b></td></tr>
+<tr><td>648</td><td>Advanced Rocket</td></tr>
+</table>
+
+
+#### Category
+For instance we have Drone Shield HP bonus. Drones and Fighters are very unique in this means. It is a Category not a Group or Market Group.
+```sql
+SELECT categoryID, categoryName FROM invCategories WHERE categoryName LIKE "%drone%" AND published=1
+```
+<table>
+<tr><td><b>18</b></td><td><b>Drone</b></td></tr>
+</table>
+
+#### Market Group
+For instance if we need to find the Small Hybrid Turret Tracking bonus entity ID. There are two types of Hybrid Turrets: Blasters and Railguns. It is a Market Groups. You can use this query to invMarketGroups table:
+```sql
+SELECT marketGroupID, parentGroupID, marketGroupName, description FROM invMarketGroups WHERE description LIKE "%blaster%"
+```
+<table>
+<tr><td>86</td><td>10</td><td>Hybrid Turrets</td><td>Hybrid turrets are specifically designed to house railguns and blasters.</td></tr>
+<tr><td>100</td><td>11</td><td>Hybrid Charges</td><td>Charges with a plasma core designed for railguns and blasters</td></tr>
+<tr><td>556</td><td>86</td><td>Blasters</td><td>Blasters fire magnetically contained balls of subatomic particles.</td></tr>
+<tr><td><b>561</b></td><td><b>556</b></td><td><b>Small</b></td><td><b>Fast-tracking, low-damage blasters, for use on frigates.</b></td></tr>
+<tr><td>562</td><td>556</td><td>Medium</td><td>Medium-sized blasters, for use on cruisers.</td></tr>
+<tr><td>563</td><td>556</td><td>Large</td><td>Slow-tracking, high-damage blasters, for use on battleships.</td></tr>
+<tr><td>771</td><td>556</td><td>Extra Large</td><td>Capital ship blasters, for use on dreadnoughts and titans.</td></tr>
+<tr><td>849</td><td>100</td><td>Advanced Blaster Charges</td><td>Technologically advanced blaster ammunition.</td></tr>
+<tr><td>365899</td><td>365898</td><td>Blaster Ammo Expansion Units</td><td>Blaster Ammo Expansion Units.</td></tr>
+</table>
+
+The very first cell value of the emphasized row is what we do need. The second column links to the parent Market Group. In this case the third row "Blasters". The same like we need to find the ID for Small Railguns.
 
 ### Role or skill level depended bonus
 Pretty self explanatory:
