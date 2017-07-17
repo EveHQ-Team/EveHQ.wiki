@@ -1,6 +1,6 @@
 SDE stands for Static Data Export. It is the data CCP publish to third party developers. The SDE as we will use it is comprised of YAML-files and a SQLite DB.
 
-This sqlite DB can be downloaded from Steve Ronuken's sde conversions, hosted on his 'fuzzwork' site.
+This sqlite DB can be downloaded from Steve Ronuken's sde conversions, hosted on his ['fuzzwork' site](https://www.fuzzwork.co.uk/dump/latest/).
 
 The YAML-files come from the CCP SDE export, available at https://developers.eveonline.com/resource/resources.
 
