@@ -2,7 +2,7 @@
 
 You will find here all information we can provide about EveHQ development.
 
-### How to handle a "simple" eve update
+### How to handle a "simple" EVE Online update
 - Check out the patch note and write down every change that require attention. (Bonuses, mechanic changes, names).
 - [Download latest SDE data](https://github.com/EveHQ-Team/EveHQ/wiki/Download-new-SDE-data).
 - Update effects.csv, [ShipBonuses.csv](https://github.com/Slivo-fr/EveHQ/wiki/ShipBonuses-CSV-file) \([Ship bonuses new explanation](https://github.com/EveHQ-Team/EveHQ/wiki/Understanding-of-Ship-bonuses-CSV-file-updating)\) or ShipModeBonuses to match related changes.
