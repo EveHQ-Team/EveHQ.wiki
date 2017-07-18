@@ -147,6 +147,9 @@ WHERE description LIKE "%blaster%"
 
 The very first cell value of the emphasized row is what we do need. The second column links to the parent Market Group. In this case the third row "Blasters". The same like we need to find the ID for Small Railguns.
 
+### Attribute
+This kind used for instance for Heat Damage Reduction for moules
+
 ### Role or skill level depended bonus
 Pretty self explanatory:
 * 0 - role bonus
