@@ -10,3 +10,5 @@ If you get any error during the last two points, either some SDE file is missing
 Once the process has been running without errors, you can start EveHQ, it will use the new generated cache files. You can just press F5 in Visual Studio.
 
 If you used EveHQ on this computer before, after starting it from within Visual Studio you will present with your saved characters data.
+
+You need to repeat this process after each update of SDE.
