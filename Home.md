@@ -1,4 +1,4 @@
-## Welcome to the EveHQ wiki!
+## Welcome to the EveHQ Wiki!
 
 You will find here all information we can provide about EveHQ development.
 
