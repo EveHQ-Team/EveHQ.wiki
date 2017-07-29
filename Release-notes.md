@@ -7,3 +7,7 @@
 * [[Fitter] Wrong CPU and PWG bonuses for some T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/17)
 
 ## 2.31.0
+* [[Fitter] Add support for new CONCORD ships Pacifier and Enforcer](https://github.com/EveHQ-Team/EveHQ/issues/18)
+* [[Fitter] Add support for new ships Molok, Chemosh, Dagon](https://github.com/EveHQ-Team/EveHQ/issues/19)
+* [[Fitter] Add basic support for structures to fitter](https://github.com/EveHQ-Team/EveHQ/issues/20)
+* Some other bug fixes I'm not aware of.
