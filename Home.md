@@ -1,5 +1,7 @@
 ## Welcome to the EveHQ Wiki!
 
+[**Release notes**](https://github.com/EveHQ-Team/EveHQ/wiki/Release-notes)
+
 You will find here all information we can provide about EveHQ development.
 
 ### How to handle a "simple" EVE Online update
