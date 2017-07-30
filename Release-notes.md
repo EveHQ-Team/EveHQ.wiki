@@ -1,10 +1,13 @@
+## vNext
+* EVE Settings backup and restore are rewritten. [[Core][Bug] EVE settings backing up doesn't work](https://github.com/EveHQ-Team/EveHQ/issues/21). It was pretty stale code. CCP changed a few times some details where user settings are saved. Especially notable is adding profiles for accounts. Your old backups will not work, please make a new one. As well as parts of this problem were bugs [[Core][Bug] EveHQ don't backup EVE settings for Singularity server profiles](https://github.com/EveHQ-Team/EveHQ/issues/23) and [[Core][Bug] EveHQ don't store EVE folder settings](https://github.com/EveHQ-Team/EveHQ/issues/22).
+
 ## 2.31.2
 * [[Fitter][Bug]Contextual command "Find Module To Fit" on T3 subsystem slots spams an error message dialog.](https://github.com/EveHQ-Team/EveHQ/issues/8)
 * [[Fitter][Bug] Missile damage analysis handled incorrectly.](https://github.com/EveHQ-Team/EveHQ/issues/15)
-* [[Prism] Blueprint calculator throws an exception on open.](https://github.com/EveHQ-Team/EveHQ/issues/13)
+* [[Prism][Bug] Blueprint calculator throws an exception on open.](https://github.com/EveHQ-Team/EveHQ/issues/13)
 
 ## 2.31.1
-* [[Fitter] Wrong CPU and PWG bonuses for some T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/17)
+* [[Fitter][Bug] Wrong CPU and PWG bonuses for some T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/17)
 
 ## 2.31.0
 * [[Fitter] Add support for new CONCORD ships Pacifier and Enforcer](https://github.com/EveHQ-Team/EveHQ/issues/18)
