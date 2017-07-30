@@ -1,5 +1,6 @@
-## vNext
+## 2.31.3
 * EVE Settings backup and restore are rewritten. [[Core][Bug] EVE settings backing up doesn't work](https://github.com/EveHQ-Team/EveHQ/issues/21). It was pretty stale code. CCP changed a few times some details where user settings are saved. Especially notable is adding profiles for accounts. Your old backups will not work, **please make a new backups**. As well as parts of this problem were bugs [[Core][Bug] EveHQ don't backup EVE settings for Singularity server profiles](https://github.com/EveHQ-Team/EveHQ/issues/23) and [[Core][Bug] EveHQ don't store EVE folder settings](https://github.com/EveHQ-Team/EveHQ/issues/22). As a minor change I've removed gradient backgrounds from this page, rearranged a bit controls, their sizes and tab order.
+* Prism production jobs and batches management changed significantly. Now you can [add production job(s) into an existing batch or into a new batch](https://github.com/EveHQ-Team/EveHQ/issues/14) from context menu. You can [delete batch(es)](https://github.com/EveHQ-Team/EveHQ/issues/25) and [job(s)](https://github.com/EveHQ-Team/EveHQ/issues/24) from Batch Jobs tree. I've removed buttons for Delete Job action and [moved this action into context menu](https://github.com/EveHQ-Team/EveHQ/issues/26). Remaining buttons were enlarged a bit to look better and be easier accessible.
 
 ## 2.31.2
 * [[Fitter][Bug]Contextual command "Find Module To Fit" on T3 subsystem slots spams an error message dialog.](https://github.com/EveHQ-Team/EveHQ/issues/8)
