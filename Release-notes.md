@@ -1,5 +1,5 @@
 ## vNext
-* {[Prism] Select search textbox after click on Reset in BP Manager](https://github.com/EveHQ-Team/EveHQ/issues/30)
+* [[Prism] Select search textbox after click on Reset in BP Manager](https://github.com/EveHQ-Team/EveHQ/issues/30)
 * [[Fitter][Bug] Covert Reconfiguration and Augmented Plating Subsystems set signature but not add](https://github.com/EveHQ-Team/EveHQ/issues/45)
 * [[Fitter] Pacifier interfere to all modules with Warp Speed increase](https://github.com/EveHQ-Team/EveHQ/issues/46)
 * [[Fitter] Legion Core - Energy Parasitic Complex has wrong Affected entity ID for Remote Shield Booster PWG reduction bonus](https://github.com/EveHQ-Team/EveHQ/issues/47)
