@@ -1,4 +1,4 @@
-## vNext
+## 2.31.4
 * [[Prism] Select search textbox after click on Reset in BP Manager](https://github.com/EveHQ-Team/EveHQ/issues/30)
 * [[Fitter][Bug] Some SC subsystems set signature radius but not add](https://github.com/EveHQ-Team/EveHQ/issues/45)
 * [[Fitter][Bug] Pacifier interfere to all modules with Warp Speed increase](https://github.com/EveHQ-Team/EveHQ/issues/46)
