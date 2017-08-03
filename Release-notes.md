@@ -1,8 +1,8 @@
 ## vNext
 * [[Prism] Select search textbox after click on Reset in BP Manager](https://github.com/EveHQ-Team/EveHQ/issues/30)
 * [[Fitter][Bug] Covert Reconfiguration and Augmented Plating Subsystems set signature but not add](https://github.com/EveHQ-Team/EveHQ/issues/45)
-* [[Fitter] Pacifier interfere to all modules with Warp Speed increase](https://github.com/EveHQ-Team/EveHQ/issues/46)
-* [[Fitter] Legion Core - Energy Parasitic Complex has wrong Affected entity ID for Remote Shield Booster PWG reduction bonus](https://github.com/EveHQ-Team/EveHQ/issues/47)
+* [[Fitter][Bug] Pacifier interfere to all modules with Warp Speed increase](https://github.com/EveHQ-Team/EveHQ/issues/46)
+* [[Fitter][Bug] Legion Core - Energy Parasitic Complex has wrong Affected entity ID for Remote Shield Booster PWG reduction bonus](https://github.com/EveHQ-Team/EveHQ/issues/47)
 
 ## 2.31.3
 * EVE Settings backup and restore are rewritten. [[Core][Bug] EVE settings backing up doesn't work](https://github.com/EveHQ-Team/EveHQ/issues/21). It was pretty stale code. CCP changed a few times some details where user settings are saved. Especially notable is adding profiles for accounts. Your old backups will not work, **please make a new backups**. As well as parts of this problem were bugs [[Core][Bug] EveHQ don't backup EVE settings for Singularity server profiles](https://github.com/EveHQ-Team/EveHQ/issues/23) and [[Core][Bug] EveHQ don't store EVE folder settings](https://github.com/EveHQ-Team/EveHQ/issues/22). As a minor change I've removed gradient backgrounds from this page, rearranged a bit controls, their sizes and tab order.
