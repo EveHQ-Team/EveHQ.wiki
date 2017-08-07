@@ -1,9 +1,9 @@
 ## 2.31.5
-* [[Fitter] Localized Eve Fitting import](https://github.com/EveHQ-Team/EveHQ/issues/63)
-* [[Fitter] Polarized weapons and T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/62)
-* [[Fitter] Asklepian implants](https://github.com/EveHQ-Team/EveHQ/issues/58)
-* [[Fitter] Mindlink related implants don't work](https://github.com/EveHQ-Team/EveHQ/issues/53)
-* [[Fitter] Drone speed not affected by Drone Navigation skill](https://github.com/EveHQ-Team/EveHQ/issues/50)
+* [[Fitter][Bug] Localized Eve Fitting import](https://github.com/EveHQ-Team/EveHQ/issues/63)
+* [[Fitter][Bug] Polarized weapons and T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/62)
+* [[Fitter][Bug] Asklepian implants](https://github.com/EveHQ-Team/EveHQ/issues/58)
+* [[Fitter][Bug] Mindlink related implants don't work](https://github.com/EveHQ-Team/EveHQ/issues/53)
+* [[Fitter][Bug] Drone speed not affected by Drone Navigation skill](https://github.com/EveHQ-Team/EveHQ/issues/50)
 
 ## 2.31.4
 * [[Prism] Select search textbox after click on Reset in BP Manager](https://github.com/EveHQ-Team/EveHQ/issues/30)
