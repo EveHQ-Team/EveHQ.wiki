@@ -1,3 +1,11 @@
+## 2.31.6
+* [Remove Google+ account from release message file](https://github.com/EveHQ-Team/EveHQ/issues/65)
+* [[Skill planner] Advanced weapon upgrade](https://github.com/EveHQ-Team/EveHQ/issues/60)
+* [[Item Browser] #System crash EveHQ](https://github.com/EveHQ-Team/EveHQ/issues/55)
+* [[Prism] Invention jobs](https://github.com/EveHQ-Team/EveHQ/issues/54)
+* [[Prism] BP material calculations](https://github.com/EveHQ-Team/EveHQ/issues/52)
+* [[Prism] Asset viewer locations. Player owned structures](https://github.com/EveHQ-Team/EveHQ/issues/51)
+
 ## 2.31.5
 * [[Fitter][Bug] Localized Eve Fitting import](https://github.com/EveHQ-Team/EveHQ/issues/63)
 * [[Fitter][Bug] Polarized weapons and T3 subsystems](https://github.com/EveHQ-Team/EveHQ/issues/62)
