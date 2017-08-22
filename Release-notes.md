@@ -1,3 +1,5 @@
+## 2.31.7
+* [[Prism][Bug] Exception for some structures](https://github.com/EveHQ-Team/EveHQ/issues/80)
 ## 2.31.6
 * [Remove Google+ account from release message file](https://github.com/EveHQ-Team/EveHQ/issues/65)
 * [[Skill planner][Bug] Advanced weapon upgrade](https://github.com/EveHQ-Team/EveHQ/issues/60)
