@@ -1,3 +1,7 @@
+## 2.31.8
+* Updated SDE. Finally Tengu image is good again.
+* [[Prism] Asset Viewer - Error exporting Assets](https://github.com/EveHQ-Team/EveHQ/issues/90)
+* Possibly could be fixed long Prism loading time if it depends on EVE Central down.
 ## 2.31.7
 * [[Prism][Bug] Exception for some structures](https://github.com/EveHQ-Team/EveHQ/issues/80)
 ## 2.31.6
