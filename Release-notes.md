@@ -1,3 +1,7 @@
+## 2.31.10
+* [Lifeblood update. Add new ships and apply changes to the present](https://github.com/EveHQ-Team/EveHQ/issues/99)
+## 2.31.9
+* [Replace Eve Central market data provider with another one](https://github.com/EveHQ-Team/EveHQ/issues/98)
 ## 2.31.8
 * Updated SDE. Finally Tengu image is good again.
 * [[Prism] Asset Viewer - Error exporting Assets](https://github.com/EveHQ-Team/EveHQ/issues/90)
