@@ -1,3 +1,6 @@
+## 2.31.11
+* [[Market Prices] Market Tab not working](https://github.com/EveHQ-Team/EveHQ/issues/91) I've added a market provider for the official CCP's ESI market prices and orders endpoint! At the first sight it works but could be buggy. Please give me your feedback in the issue tracker on GitHub. This market provider will selected by default. You can change it back to Fuzzwork one in settings.
+* [[Fitter] Legion Core Sub - Neutralizer Fitting Bonus](https://github.com/EveHQ-Team/EveHQ/issues/101).
 ## 2.31.10
 * [Lifeblood update. Add new ships and apply changes to the present](https://github.com/EveHQ-Team/EveHQ/issues/99)
 ## 2.31.9
